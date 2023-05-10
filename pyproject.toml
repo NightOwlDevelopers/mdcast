@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdcast"
+version = "1.0.3"
+readme = "README.md"
+description = "A small Markdown-to-HTML renderer."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anmol Agarwal", email = "aa577@expert.micro1.ai" }]
+
+[project.scripts]
+mdcast = "mdcast.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["mdcast_core"]
+
+[project.urls]
+Homepage = "https://github.com/NightOwlDevelopers/mdcast"
+Repository = "https://github.com/NightOwlDevelopers/mdcast"
